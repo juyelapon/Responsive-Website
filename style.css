@@ -1,0 +1,748 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lexend:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+}
+.main-container {
+  max-width: 1440px;
+  margin: auto;
+  width: 100%;
+}
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  align-items: center;
+}
+.nav-flex ul {
+  display: flex;
+}
+.nav-flex ul li {
+  list-style: none;
+  padding: 10px 10px;
+  margin: 0 22px;
+}
+.nav-flex ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-family: "Barlow", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+.nav-flex .contact-btn {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: #ffffff;
+  width: 140px;
+  background-color: #0a84ff;
+  border: none;
+  height: 42px;
+}
+header {
+  background-image: url(./images-file/Hero.png);
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  margin-bottom: 200px;
+  z-index: -1;
+}
+.hero-area-flex {
+  margin-left: 149px;
+}
+.hero-area-flex h1 {
+  color: #ffffff;
+  font-size: 72px;
+  font-weight: 700;
+  font-family: "Barlow", sans-serif;
+  width: 712px;
+  height: 172px;
+  line-height: 100px;
+}
+.hd-span {
+  border-radius: 16px;
+  background-color: #0a84ff;
+  padding-right: 20px;
+  padding-left: 20px;
+  padding-bottom: 10px;
+}
+.hero-area-flex #p {
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  color: rgb(255, 255, 255, 0.8);
+  width: 547px;
+  height: 64px;
+  margin-top: 55px;
+  line-height: 32px;
+}
+.hero-area-flex .meeting-btn {
+  margin-top: 43px;
+  background-color: #0a84ff;
+  color: #ffffff;
+  width: 165px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+}
+.heru-p {
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  color: rgb(255, 255, 255, 0.8);
+}
+
+.heru-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 700px;
+}
+.second {
+  margin-left: -149px;
+  margin-top: 150px;
+}
+
+/* header part end ............................................... */
+
+.first-div {
+  border: 1px solid #8961ff;
+}
+
+.card-flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+}
+
+/* first section complete .................................................. */
+h2 {
+  color: #ffffff;
+  font-family: "Barlow", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  margin: 0 auto;
+  max-width: 600px;
+  margin-top: 115px;
+  height: 112px;
+  line-height: 56px;
+}
+
+h2 .span {
+  margin-left: 125px;
+}
+
+.card-flexx {
+  margin-top: 100px;
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  position: relative;
+}
+
+.second-sec-img {
+  position: absolute;
+  top: -100px;
+  left: 0px;
+  z-index: -1;
+}
+.twi-s-img {
+  left: 1200px;
+  top: 350px;
+}
+h4 {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 24px;
+  font-family: "Barlow", sans-serif;
+}
+
+.cardone {
+  background-color: #141414;
+  border-radius: 36px;
+}
+
+.cardone h4 {
+  margin: 32px 77px;
+}
+
+.cardone p {
+  color: rgb(255, 255, 255, 0.8);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Barlow", sans-serif;
+  max-width: 265px;
+  line-height: 24px;
+  margin: 32px 56px 42px 56px;
+}
+
+
+.cardtwo {
+  background-color: #141414;
+  border-radius: 36px;
+}
+
+.cardtwo h4 {
+  margin: 32px 83.5px;
+}
+
+.cardtwo img {
+  margin: 60.5px 83.5px 32px 83.5px;
+}
+
+.cardtwo p {
+  color: rgb(255, 255, 255, 0.8);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Barlow", sans-serif;
+  max-width: 265px;
+  margin: 32px 56px 60.5px 56px;
+  line-height: 24px;
+}
+
+.cardthree {
+  background-color: #141414;
+  border-radius: 36px;
+}
+
+.cardthree h4 {
+  margin: 32px 83.5px;
+}
+
+.cardthree img {
+  margin: 60.5px 83.5px 32px 83.5px;
+}
+
+.cardthree p {
+  color: rgb(255, 255, 255, 0.8);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Barlow", sans-serif;
+  max-width: 265px;
+  line-height: 24px;
+  margin: 32px 56px 60.5px 56px;
+}
+
+.images-frame img {
+  margin-left: 1250px;
+  margin-top: 180px;
+}
+
+.h {
+  text-align: center;
+}
+
+/* second part complete ............................................. */
+
+h3 {
+  color: #ffffff;
+  font-family: "Barlow", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 56px;
+  margin-bottom: 60px;
+}
+.one {
+  border-radius: 1000px;
+  background-color: #141414;
+  width: 280px;
+  height: 280px;
+  gap: 16px;
+  padding: 42px 0;
+  box-shadow: 0 0 0 10px #000000;
+  margin-right: -30px;
+  z-index: 4;
+}
+
+.one .svg {
+  display: block;
+  margin: 0 auto;
+}
+
+/* .solutions {
+  margin-left: 60px;
+} */
+
+.one .inno {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.one p {
+  color: rgb(255, 255, 255, 0.7);
+  width: 196px;
+ 
+  margin: 0 auto;
+  font-family: "Barlow", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.two {
+  border-radius: 1000px;
+  background-color: #141414;
+  width: 280px;
+  height: 280px;
+  gap: 16px;
+  padding: 42px 0;
+  box-shadow: 0 0 0 10px #000000;
+  margin-right: -30px;
+  z-index: 4;
+}
+
+.two .collaboration {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.two .colla {
+  display: block;
+  margin: 0 auto;
+}
+
+.two .collab {
+  color: rgb(255, 255, 255, 0.7);
+  width: 196px;
+  margin: 0 auto;
+  font-family: "Barlow", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.three {
+  border-radius: 1000px;
+  background-color: #141414;
+  width: 280px;
+  height: 280px;
+  gap: 16px;
+  padding: 42px 0;
+  box-shadow: 0 0 0 10px #000000;
+  margin-right: -30px;
+  z-index: 4;
+}
+
+.three .exxe {
+  display: block;
+  margin: 0 auto;
+}
+
+.three .excellence {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.three .exce {
+  color: rgb(255, 255, 255, 0.7);
+  width: 196px;
+  margin: 0 auto;
+  font-family: "Barlow", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* .three .outcomes {
+  margin-left: 50px;
+} */
+
+.four {
+  border-radius: 1000px;
+  background-color: #141414;
+  width: 280px;
+  height: 280px;
+  gap: 16px;
+  padding: 42px 0;
+  box-shadow: 0 0 0 10px #000000;
+  margin-right: -30px;
+  z-index: 4;
+}
+
+.four .svgg {
+  display: block;
+  margin: 0 auto;
+}
+
+.four .inte {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.four .ope {
+  color: rgb(255, 255, 255, 0.7);
+  width: 196px;
+  margin: 0 auto;
+  font-family: "Barlow", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* Fourth section .................................................... */
+.why {
+  font-size: 36px;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  color: #ffffff;
+  margin-top: 100px;
+}
+
+.img-flex {
+  display: flex;
+  margin-top: 75px;
+  margin-left: 172px;
+  margin-right: 172px;
+  margin-bottom: 40px;
+  gap: 60px;
+}
+
+.paragraph-flex {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  /* position: relative; */
+}
+.paragraph-flex #img {
+  margin-bottom: 40px;
+}
+
+.paragraph-flex .same {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lexend", sans-serif;
+  width: 325.33px;
+  line-height: 150%;
+  text-align: center;
+}
+
+.paragraph-flex h5 {
+  color: #0a84ff;
+  font-size: 20px;
+  font-family: "Lexend", sans-serif;
+  font-weight: 600;
+  width: 120px;
+  line-height: 110%;
+  height: 37px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.ceo {
+  color: rgb(10, 132, 255, 0.6);
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.ceoo {
+  color: rgb(10, 132, 255, 0.6);
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.samee {
+  position: absolute;
+  top: 100px;
+  right: 0;
+  top: 40px;
+}
+
+.imgg {
+  position: relative;
+  bottom: 260px;
+}
+
+.sameee {
+  position: absolute;
+  top: 40px;
+  left: 0;
+}
+
+.svgone {
+  border-radius: 1000px;
+  padding: 18px 12px;
+  width: 52px;
+  height: 52px;
+  background-color: #141414;
+  position: absolute;
+  left: 0;
+  margin-left: -100px;
+  bottom: 110px;
+}
+
+.sv {
+  position: relative;
+}
+
+.svgt {
+  border-radius: 1000px;
+  padding: 12px 12px;
+  width: 52px;
+  height: 52px;
+  background-color: #141414;
+  position: absolute;
+  right: 0;
+  margin-right: -100px;
+  bottom: 115px;
+}
+
+.learn-btn {
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Barlow", sans-serif;
+  padding: 14px 47.5px;
+  border-radius: 10px;
+  border: none;
+  background-color: #0a84ff;
+  display: block;
+  margin: 0 auto;
+  margin-top: 61px;
+}
+
+/* fourth section complete ....................................... */
+.fifth {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  text-align: center;
+}
+
+.one-flex {
+  border-radius: 36px;
+  background-color: #1e1e1e;
+  width: 798px;
+  height: 254px;
+  padding: 50px;
+  margin: 72px auto;
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.one-flex .waht {
+  color: #0a84ff;
+  width: 588px;
+  margin-top: 30px;
+  font-weight: 400;
+}
+
+.zero {
+  width: 80px;
+  height: 80px;
+  padding: 20px 25px;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, #2e2e2e, #1e1e1e);
+  box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.1);
+  color: #0a84ff;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  font-size: 28px;
+}
+
+.Catalyst {
+  color: rgb(255, 255, 255, 0.6);
+  width: 588px;
+  height: 108px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.error {
+  width: 798px;
+  height: 140px;
+  padding: 50px 30px;
+  background-color: #141414;
+  border-radius: 36px;
+  margin: 24px auto;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error .zero-two {
+  border-radius: 12px;
+  padding: 20px 20px;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(to bottom, #2e2e2e, #141414);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  font-size: 28px;
+}
+
+.error .lorem {
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Barlow", sans-serif;
+}
+
+/* Fifth part done ....................................... */
+footer {
+  padding-bottom: 127px;
+  max-width: 1440px;
+  margin: auto;
+}
+
+.footer-flex {
+  display: flex;
+  margin-top: 82.5px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ul-item {
+  display: flex;
+}
+
+.ul-item li {
+  list-style: none;
+}
+
+.ul-item li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 18px;
+  font-family: "Barlow", sans-serif;
+  margin: 0px 30px;
+}
+
+.footer-logo {
+  margin-right: 275px;
+}
+
+.box {
+  width: 258px;
+  height: 92px;
+  padding: 14px 14px 14px 24px;
+  border-radius: 12px;
+  border: 1px solid rgb(128, 128, 128, 0.15);
+  display: flex;
+  justify-content: space-between;
+}
+
+.fb {
+  background: linear-gradient(to bottom, #2e2e2e, #141414);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 64px;
+  height: 64px;
+  padding: 20px 20px;
+  border-radius: 12px;
+}
+
+.yahoo {
+  background: linear-gradient(to bottom, #2e2e2e, #141414);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 64px;
+  height: 64px;
+  padding: 20px 20px;
+  border-radius: 12px;
+}
+
+.in {
+  background: linear-gradient(to bottom, #2e2e2e, #141414);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 64px;
+  height: 64px;
+  padding: 20px 20px;
+  border-radius: 12px;
+}
+
+.contact-flex {
+  display: flex;
+  margin-top: 90px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.same-h5 {
+  color: rgb(255, 255, 255, 0.9);
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+h6 {
+  color: rgb(255, 255, 255, 0.7);
+  gap: 24px;
+  font-size: 18px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+}
+.gap {
+  display: flex;
+  gap: 24px;
+}
+
+/* =============my codes================ */
+.fa-bars {
+  display: none;
+  font-size: 25px;
+}
+#third-section {
+  position: relative;
+  margin-top: 150px;
+}
+.circle-box-container {
+  display: flex;
+  justify-content: center;
+}
+.third-p {
+  position: relative;
+}
+.first-p {
+  position: relative;
+}
+#fifth-section {
+  padding-bottom: 100px;
+}
+.flex-one {
+  display: flex;
+  gap: 10px;
+}
+.flex-two {
+  display: flex;
+  gap: 10px;
+}
+.flex-three {
+  display: flex;
+  gap: 10px;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  width: 60%;
+}
+
+.heru-follo {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
